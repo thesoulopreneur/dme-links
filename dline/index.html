@@ -111,7 +111,11 @@ a{color:var(--ember)}
 <script>
 {
   // Stripe payment links: paste each buy.stripe.com URL here. Empty = shows "coming soon".
-  const LINKS = { p3: "", p6: "", p12: "" };
+  const LINKS = {
+    p3:  "https://buy.stripe.com/dRm14mfm53k97NO60T5AQ0b",
+    p6:  "https://buy.stripe.com/6oU5kC7TD07X3xyfBt5AQ0c",
+    p12: "https://buy.stripe.com/6oU4gyddX9Ixc44fBt5AQ0d"
+  };
   const packs = [
     { k: "p3",  n: 3,  price: 150, note: "a full week: Tue, Thu, Sat" },
     { k: "p6",  n: 6,  price: 280, note: "two full weeks" },
