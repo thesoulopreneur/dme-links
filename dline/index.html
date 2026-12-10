@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DME D-Line Class</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a coach's direct, no-nonsense sign-up sheet. Big, plain, fast on a phone; readable at 60+.
+   IDEA: the clipboard roster taped to the gym door: schedule up top, packs, then three steps.
+   PICTURE: the price cards themselves, under a short title, with an orange crack divider (DME's grit motif).
+   COLOUR and TYPE: white ground, flame orange #F96600 fields, ember #B84200 accent text, near-black ink. Archivo + Inter.
+   LAYOUT: one column on phones; cards in a 3-up row above 820px. Nothing below 15px. */
+:root{color-scheme:light;--bg:#fff;--ink:#14100E;--flame:#F96600;--ember:#B84200;--tint:#FFF1E8;--line:#E2D6CC}
+:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;margin:0;line-height:1.08;text-wrap:balance}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+a{color:var(--ember)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--flame);color:#fff;padding:18px max(5vw,16px)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font:800 18px/1.1 Archivo,sans-serif;letter-spacing:.01em}
+.brand small{display:block;font:600 14px/1.3 Inter,sans-serif;opacity:1}
+.txt{color:#fff;font-weight:700;text-decoration:none;font-size:16px;white-space:nowrap;border:2px solid #fff;border-radius:999px;padding:8px 16px}
+</style>
+<header class="top"><div class="wrap">
+  <div class="brand">DREAM MAKERS ELITE<small>Clifton Heights, PA</small></div>
+  <a class="txt" href="tel:+12159087678">Text Coach Beaty: (215) 908-7678</a>
+</div></header>
+
+<style>
+.hero h1{font-size:clamp(36px,6vw,56px);font-weight:900}
+.hero p{font-size:clamp(17px,2vw,20px);max-width:640px;margin:12px 0 0}
+.crack{display:block;width:100%;height:22px;margin:22px 0 0}
+.sched{display:grid;gap:0;margin-top:22px;border-top:3px solid var(--ink)}
+.sched div{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:16px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+.sched b{font:800 clamp(20px,3vw,26px)/1.1 Archivo,sans-serif}
+.sched span{font:700 clamp(20px,3vw,26px)/1.1 Archivo,sans-serif;color:var(--ember);white-space:nowrap}
+.meta{margin-top:14px;font-weight:600}
+</style>
+<section class="band hero"><div class="wrap">
+  <h1>D-Line Class</h1>
+  <p>90-minute defensive line sessions with Coach Tony Beaty: feet and run game, pass rush hands, and knowing your job snap to snap.</p>
+  <svg class="crack" viewBox="0 0 1000 22" preserveAspectRatio="none" aria-hidden="true"><path d="M0 11 L140 11 L170 4 L210 17 L250 8 L300 13 L360 3 L400 15 L460 9 L520 12 L560 2 L610 18 L660 10 L720 13 L770 5 L820 16 L880 9 L1000 11" fill="none" stroke="#F96600" stroke-width="3" stroke-linejoin="round"/></svg>
+  <div class="sched" aria-label="Class schedule">
+    <div><b>Tuesday</b><span>7:00 to 8:30 PM</span></div>
+    <div><b>Thursday</b><span>7:00 to 8:30 PM</span></div>
+    <div><b>Saturday</b><span>10:00 to 11:30 AM</span></div>
+  </div>
+  <p class="meta">300 East Madison Avenue, Clifton Heights, PA 19018</p>
+</div></section>
+
+<style>
+.packs{background:var(--tint)}
+.packs h2{font-size:clamp(28px,4vw,40px)}
+.packs .lead{margin:8px 0 22px;font-size:18px}
+.grid{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:820px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:6px}
+.card.best{border-color:var(--flame);box-shadow:0 0 0 3px var(--flame)}
+.tag{align-self:flex-start;background:var(--flame);color:#fff;font:700 14px/1 Inter,sans-serif;padding:7px 10px;border-radius:999px}
+.n{font:900 clamp(30px,4vw,38px)/1 Archivo,sans-serif}
+.price{font:800 clamp(38px,5vw,48px)/1 Archivo,sans-serif;color:var(--ember);margin-top:6px}
+.per{font-size:16px;font-weight:600}
+.buy{margin-top:14px;display:block;text-align:center;background:var(--ink);color:#fff;text-decoration:none;font:800 19px/1 Archivo,sans-serif;padding:18px 14px;border-radius:10px;min-height:44px}
+.buy:hover,.buy:focus-visible{background:var(--ember);outline:3px solid var(--flame);outline-offset:2px}
+.buy.off{background:#fff;color:var(--ink);border:2px dashed var(--ink);font:700 16px/1.35 Inter,sans-serif;pointer-events:none}
+</style>
+<section class="band packs" id="packs"><div class="wrap">
+  <h2>Pick your pack</h2>
+  <p class="lead">Pay online before you come. No cash, and no paying at the door. Spots are limited.</p>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+.steps h2{font-size:clamp(26px,3.5vw,36px);margin-bottom:16px}
+.steps ol{list-style:none;margin:0;padding:0;display:grid;gap:14px;max-width:760px}
+.steps li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;align-items:start}
+.steps li i{font:900 26px/52px Archivo,sans-serif;font-style:normal;text-align:center;background:var(--flame);color:#fff;border-radius:50%;width:52px;height:52px}
+.steps li b{display:block;font:800 20px/1.25 Archivo,sans-serif}
+.steps p{margin:4px 0 0}
+</style>
+<section class="band steps"><div class="wrap">
+  <h2>How it works</h2>
+  <ol>
+    <li><i>1</i><div><b>Pay for your pack</b><p>Choose 3, 6 or 12 classes above. You'll enter the athlete's name and school at checkout.</p></div></li>
+    <li><i>2</i><div><b>Sign the waiver once</b><p>A parent or guardian signs for athletes under 18: <a href="https://rpsrpbjkvd.zite.so">DME waiver</a>. Every athlete needs it on file before the first class.</p></div></li>
+    <li><i>3</i><div><b>Show up ready</b><p>Come 10 minutes early. Coach Beaty has your name on the roster.</p></div></li>
+  </ol>
+</div></section>
+
+<style>
+.foot{border-top:3px solid var(--ink)}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;font-weight:600}
+.foot .pillars{font:800 16px/1.4 Archivo,sans-serif;color:var(--ember)}
+</style>
+<footer class="band foot"><div class="wrap">
+  <div>Questions? Text Coach Beaty at <span style="white-space:nowrap">(215) 908-7678</span></div>
+  <div class="pillars">Character. Education. Discipline. Excellence.</div>
+</div></footer>
+
+<script>
+{
+  // Stripe payment links: paste each buy.stripe.com URL here. Empty = shows "coming soon".
+  const LINKS = {
+    p3:  "https://buy.stripe.com/dRm14mfm53k97NO60T5AQ0b",
+    p6:  "https://buy.stripe.com/6oU5kC7TD07X3xyfBt5AQ0c",
+    p12: "https://buy.stripe.com/6oU4gyddX9Ixc44fBt5AQ0d"
+  };
+  const packs = [
+    { k: "p3",  n: 3,  price: 150, note: "a full week: Tue, Thu, Sat" },
+    { k: "p6",  n: 6,  price: 280, note: "two full weeks" },
+    { k: "p12", n: 12, price: 550, note: "four full weeks" }
+  ];
+  const per = p => (p.price / p.n).toFixed(2).replace(/\.00$/, "");
+  document.getElementById("grid").innerHTML = packs.map(p => {
+    const url = LINKS[p.k];
+    const btn = url
+      ? `<a class="buy" href="${url}">Buy ${p.n} classes</a>`
+      : `<span class="buy off">Online payment opens soon. Text Coach Beaty to hold a spot.</span>`;
+    return `<div class="card${p.best ? " best" : ""}">${p.best ? '<span class="tag">Most popular</span>' : ""}
+      <div class="n">${p.n} classes</div><div class="price">$${p.price}</div>
+      <div class="per">$${per(p)} per class · ${p.note}</div>${btn}</div>`;
+  }).join("");
+}
+</script>
+</body>
+</html>
