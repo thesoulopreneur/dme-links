@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dream Makers Elite — Official Links</title>
-<meta name="description" content="Official links for Dream Makers Elite — 5th–8th Grade O-Line / D-Line Academy, Diagnostics, Waivers, and Training in Clifton Heights, PA.">
+<meta name="description" content="Official links for Dream Makers Elite — 5th–8th Grade O-Line / D-Line Academy, High School & College D-Line Training, Diagnostics, and Waivers in Clifton Heights, PA.">
 <meta name="theme-color" content="#0B0B0B">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,12 +12,9 @@
 <style>
   :root {
     --flame: #F96600;
-    --flame-bright: #FF8126;
+    --flame-bright: #FF852B;
     --gold: #FFB800;
     --obsidian: #070708;
-    --card: rgba(18, 17, 17, 0.86);
-    --edge: rgba(255, 255, 255, 0.13);
-    --edge-top: rgba(255, 255, 255, 0.28);
     --text: #FFFFFF;
     --muted: #E6DFD8;
   }
@@ -45,15 +42,12 @@
   }
 
   /* HERO BRAND HEADER */
-  header {
-    text-align: center;
-    margin-bottom: 28px;
-  }
+  header { text-align: center; margin-bottom: 26px; }
   .crest-wrap {
     display: inline-block;
     padding: 5px;
     border-radius: 22px;
-    background: linear-gradient(145deg, var(--gold), var(--flame), rgba(255,255,255,0.2));
+    background: linear-gradient(145deg, var(--gold), var(--flame), rgba(255,255,255,0.22));
     box-shadow: 0 0 36px rgba(249, 102, 0, 0.55), 0 14px 34px rgba(0, 0, 0, 0.75);
     margin-bottom: 16px;
   }
@@ -74,10 +68,10 @@
   }
   header h1 span {
     color: #FF7A1A;
-    text-shadow: 0 0 22px rgba(249, 102, 0, 0.5);
+    text-shadow: 0 0 22px rgba(249, 102, 0, 0.55);
   }
   header p {
-    font-size: 16px;
+    font-size: 15px;
     font-weight: 700;
     color: var(--gold);
     text-transform: uppercase;
@@ -86,9 +80,7 @@
   }
 
   /* SECTION HEADERS */
-  .group {
-    margin-top: 28px;
-  }
+  .group { margin-top: 28px; }
   .group-title {
     display: flex;
     align-items: center;
@@ -107,25 +99,25 @@
     background: linear-gradient(90deg, rgba(249,102,0,0.55), transparent);
   }
 
-  /* FEATURED SHIMMERING FLAME BUTTON */
+  /* #1 TOP HERO BUTTON (BRIGHTEST + TIME-LOOPED SHIMMER) */
   a.btn-featured {
     position: relative;
     overflow: hidden;
     display: block;
-    background: linear-gradient(180deg, #FF8A2B 0%, #F96600 54%, #C94900 100%);
+    background: linear-gradient(180deg, #FF8E33 0%, #F96600 52%, #C94900 100%);
     color: #fff;
     text-decoration: none;
     text-align: center;
-    padding: 20px 18px;
-    border-radius: 14px;
+    padding: 22px 18px;
+    border-radius: 15px;
     margin-bottom: 12px;
-    border: 1px solid rgba(255, 224, 178, 0.6);
-    box-shadow: inset 0 2px 1px rgba(255, 255, 255, 0.45),
+    border: 1px solid rgba(255, 226, 180, 0.65);
+    box-shadow: inset 0 2px 1px rgba(255, 255, 255, 0.48),
                 inset 0 -3px 6px rgba(102, 30, 0, 0.5),
-                0 14px 34px rgba(249, 102, 0, 0.52);
+                0 14px 36px rgba(249, 102, 0, 0.55);
     transition: transform 0.18s ease, box-shadow 0.2s ease;
   }
-  a.btn-featured::after {
+  a.btn-featured.shimmer::after {
     content: "";
     position: absolute;
     top: 0; left: 0; width: 42%; height: 100%;
@@ -133,6 +125,24 @@
     animation: sheenSweep 3.8s infinite;
     pointer-events: none;
   }
+  /* PROMINENT D-LINE HERO CARD (BRIGHT ORANGE GLOSS, SHINE ON HOVER) */
+  a.btn-featured.dline {
+    background: linear-gradient(180deg, #F57A1F 0%, #DF5500 54%, #AE3B00 100%);
+    border-color: rgba(255, 210, 150, 0.55);
+    box-shadow: inset 0 2px 1px rgba(255, 255, 255, 0.38),
+                inset 0 -3px 6px rgba(90, 26, 0, 0.5),
+                0 12px 30px rgba(249, 102, 0, 0.42);
+  }
+  a.btn-featured.dline::after {
+    content: "";
+    position: absolute;
+    top: 0; left: -140%; width: 55%; height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.36), transparent);
+    transform: skewX(-22deg);
+    transition: left 0.55s ease;
+    pointer-events: none;
+  }
+  a.btn-featured.dline:hover::after { left: 140%; }
   a.btn-featured:hover {
     transform: translateY(-2px);
     box-shadow: inset 0 2px 1px rgba(255, 255, 255, 0.55),
@@ -140,14 +150,14 @@
   }
   .feat-kicker {
     display: inline-block;
-    background: rgba(9, 9, 9, 0.35);
-    border: 1px solid rgba(255, 255, 255, 0.35);
+    background: rgba(9, 9, 9, 0.36);
+    border: 1px solid rgba(255, 255, 255, 0.36);
     color: #FFF4D6;
     font-size: 12px;
     font-weight: 800;
     letter-spacing: 0.1em;
     text-transform: uppercase;
-    padding: 4px 10px;
+    padding: 4px 11px;
     border-radius: 99px;
     margin-bottom: 8px;
   }
@@ -163,46 +173,154 @@
     font-size: 15px;
     font-weight: 700;
     color: #FFF3E0;
-    margin-top: 5px;
+    margin-top: 6px;
   }
 
-  /* OBSIDIAN GLASS + ORANGE RIM BUTTONS */
-  a.btn {
+  /* COMPACT UTILITY BUTTON (IN BETWEEN) */
+  a.btn-utility {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background: linear-gradient(180deg, rgba(32, 28, 26, 0.92), rgba(14, 13, 13, 0.96));
+    color: #FFE4BD;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 16px;
+    padding: 13px 16px;
+    border-radius: 11px;
+    margin-bottom: 12px;
+    border: 1px solid rgba(255, 184, 0, 0.45);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), 0 8px 20px rgba(0, 0, 0, 0.5);
+    transition: transform 0.16s ease, border-color 0.16s ease;
+  }
+  a.btn-utility:hover { transform: translateY(-1px); border-color: var(--gold); color: #fff; }
+
+  /* STANDARD RICH FLAME-ORANGE GLOSSY BUTTONS (GLOSS ON HOVER/TAP) */
+  a.btn, button.btn {
     position: relative;
     overflow: hidden;
+    width: 100%;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 12px;
-    background: linear-gradient(180deg, rgba(30, 28, 27, 0.9) 0%, rgba(15, 14, 14, 0.96) 100%);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-    color: #fff;
+    background: linear-gradient(180deg, #E26410 0%, #C44A00 56%, #993400 100%);
+    color: #FFFFFF;
     text-decoration: none;
-    font-weight: 700;
+    font-family: inherit;
+    font-weight: 800;
     font-size: 18px;
+    text-align: left;
     padding: 17px 18px;
     border-radius: 13px;
     margin-bottom: 11px;
-    border: 1px solid rgba(255, 255, 255, 0.13);
-    border-top: 1px solid rgba(255, 255, 255, 0.25);
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.10), 0 10px 26px rgba(0, 0, 0, 0.55);
-    transition: transform 0.16s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    border: 1px solid rgba(255, 206, 152, 0.42);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.34),
+                inset 0 -2px 5px rgba(74, 20, 0, 0.45),
+                0 10px 24px rgba(0, 0, 0, 0.52);
+    cursor: pointer;
+    transition: transform 0.16s ease, box-shadow 0.18s ease, filter 0.18s ease;
   }
-  a.btn:hover, a.btn:active {
+  a.btn::after, button.btn::after {
+    content: "";
+    position: absolute;
+    top: 0; left: -140%; width: 52%; height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.34), transparent);
+    transform: skewX(-22deg);
+    transition: left 0.5s ease;
+    pointer-events: none;
+  }
+  a.btn:hover::after, button.btn:hover::after,
+  a.btn:active::after, button.btn:active::after { left: 145%; }
+  a.btn:hover, button.btn:hover {
     transform: translateY(-2px);
-    border-color: rgba(249, 102, 0, 0.78);
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 14px 32px rgba(249, 102, 0, 0.28);
+    filter: brightness(1.07);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45),
+                0 14px 30px rgba(249, 102, 0, 0.38);
   }
-  a.btn .arrow {
-    color: var(--flame-bright);
+  .arrow {
+    color: #FFF0D4;
     font-family: 'Archivo Black', sans-serif;
     font-size: 18px;
     flex-shrink: 0;
   }
-  a.btn.gold-rim {
-    border-color: rgba(255, 184, 0, 0.42);
-    border-top-color: rgba(255, 210, 120, 0.65);
+  button.btn.gated {
+    background: linear-gradient(180deg, #B84A0A 0%, #8E3300 60%, #6D2500 100%);
+    border-color: rgba(255, 184, 0, 0.55);
+  }
+
+  /* SCHOLARSHIP CODE GATE MODAL */
+  .modal-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(5, 5, 6, 0.86);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    z-index: 100;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal {
+    width: 100%;
+    max-width: 440px;
+    background: linear-gradient(180deg, #1B1816, #0E0D0D);
+    border: 1px solid rgba(249, 102, 0, 0.65);
+    border-top: 2px solid var(--gold);
+    border-radius: 18px;
+    padding: 28px 24px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85);
+    text-align: center;
+  }
+  .modal h3 {
+    font-family: 'Archivo Black', sans-serif;
+    font-size: 22px;
+    text-transform: uppercase;
+    color: #fff;
+    margin-bottom: 8px;
+  }
+  .modal p { font-size: 16px; color: var(--muted); margin-bottom: 16px; }
+  .modal input {
+    width: 100%;
+    padding: 15px;
+    font-size: 20px;
+    font-weight: 800;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    border-radius: 10px;
+    border: 2px solid rgba(249, 102, 0, 0.65);
+    background: #090909;
+    color: #fff;
+    margin-bottom: 14px;
+  }
+  .modal-err { color: #FCA5A5; font-weight: 700; font-size: 15px; min-height: 22px; margin-bottom: 10px; }
+  .modal-actions { display: flex; gap: 10px; }
+  .modal-cancel {
+    flex: 1;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    background: #1E1C1B;
+    color: #fff;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  .modal-submit {
+    flex: 2;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 224, 178, 0.55);
+    background: linear-gradient(180deg, #FF8A2B, #F96600);
+    color: #fff;
+    font-family: 'Archivo Black', sans-serif;
+    font-size: 16px;
+    text-transform: uppercase;
+    cursor: pointer;
   }
 
   footer {
@@ -229,21 +347,25 @@
     <p>Character · Education · Discipline · Excellence</p>
   </header>
 
-  <!-- FEATURED WINTER LAUNCH -->
+  <!-- FEATURED TRENCH PROGRAMS -->
   <div class="group" style="margin-top:0;">
-    <div class="group-title">🔥 Winter 2027 Launch · Now Open</div>
-    <a class="btn-featured" href="https://dme-trench-academy.netlify.app/?src=dme_links_hub">
+    <div class="group-title">🔥 Trench Academy &amp; Line Training</div>
+
+    <a class="btn-featured shimmer" href="https://dme-trench-academy.netlify.app/?src=dme_links_hub">
       <span class="feat-kicker">First Annual · Grades 5–8 · 20 Spots Max</span>
       <span class="feat-main">O-Line / D-Line Dog Mentality Academy</span>
       <span class="feat-sub">Starts Mon, Jan 4 · Mon &amp; Wed 7–8 PM · 12 / 8 / 4 Packs →</span>
     </a>
-    <a class="btn gold-rim" href="https://dme-trench-academy.netlify.app/onboard.html?src=dme_links_hub">
-      <span>Book / Manage OL-DL Academy Sessions (Athlete ID)</span>
-      <span class="arrow">→</span>
+
+    <a class="btn-utility" href="https://dme-trench-academy.netlify.app/onboard.html?src=dme_links_hub">
+      <span>Book / Manage 5th–8th OL-DL Sessions (Athlete ID)</span>
+      <span>→</span>
     </a>
-    <a class="btn" href="/dline/">
-      <span>D-Line Class: Sign Up &amp; Pay (3, 6 or 12 Classes)</span>
-      <span class="arrow">→</span>
+
+    <a class="btn-featured dline" href="/dline/">
+      <span class="feat-kicker">High School &amp; College · Tue &amp; Thu</span>
+      <span class="feat-main">D-Line Class: Sign Up &amp; Pay</span>
+      <span class="feat-sub">3, 6, or 12 Sessions · Elite Trench Training →</span>
     </a>
   </div>
 
@@ -275,10 +397,10 @@
       <span>Pay: Foundations Diagnostic</span>
       <span class="arrow">→</span>
     </a>
-    <a class="btn gold-rim" href="https://buy.stripe.com/aFa8wOc9T9Ixfgg74X5AQ08">
-      <span>Pay: Diagnostic — Scholarship Rate ($99.99)</span>
+    <button type="button" class="btn gated" onclick="openGate()">
+      <span>🔒 Pay: Diagnostic — Scholarship Rate ($99.99 · Code Required)</span>
       <span class="arrow">→</span>
-    </a>
+    </button>
   </div>
 
   <!-- BEFORE TRAINING -->
@@ -298,7 +420,7 @@
     </a>
   </div>
 
-  <!-- LEARN MORE -->
+  <!-- CONNECT -->
   <div class="group">
     <div class="group-title">Connect With DME</div>
     <a class="btn" href="https://sjvrtgrkhn.zite.so">
@@ -320,7 +442,69 @@
     <a href="https://www.dreammakerselite.org/privacy-policy">Privacy Policy</a> &nbsp;·&nbsp;
     <a href="https://www.dreammakerselite.org/terms-of-service">Terms of Service</a>
   </footer>
-
 </div>
+
+<!-- CODE-GATED SCHOLARSHIP MODAL -->
+<div class="modal-backdrop" id="gateModal" onclick="if(event.target===this)closeGate()">
+  <div class="modal">
+    <h3>🔒 Scholarship Approval Code</h3>
+    <p>The $99.99 Scholarship Diagnostic Rate requires an approval code from Coach Tony or Coach Rod.</p>
+    <input id="codeInput" type="text" placeholder="ENTER CODE" autocomplete="off">
+    <div class="modal-err" id="gateErr"></div>
+    <div class="modal-actions">
+      <button type="button" class="modal-cancel" onclick="closeGate()">Cancel</button>
+      <button type="button" class="modal-submit" id="gateSubmitBtn" onclick="verifyCode()">Unlock $99.99 Link →</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  const gateModal = document.getElementById("gateModal");
+  const codeInput = document.getElementById("codeInput");
+  const gateErr = document.getElementById("gateErr");
+  const gateSubmitBtn = document.getElementById("gateSubmitBtn");
+
+  function openGate() {
+    gateErr.textContent = "";
+    codeInput.value = "";
+    gateModal.classList.add("open");
+    setTimeout(() => codeInput.focus(), 60);
+  }
+  function closeGate() {
+    gateModal.classList.remove("open");
+  }
+  codeInput.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") verifyCode();
+  });
+
+  async function verifyCode() {
+    const code = codeInput.value.trim();
+    if (!code) {
+      gateErr.textContent = "Please enter your approval code.";
+      return;
+    }
+    gateErr.textContent = "";
+    gateSubmitBtn.disabled = true;
+    gateSubmitBtn.textContent = "Verifying...";
+
+    try {
+      const res = await fetch("https://dme-trench-academy.netlify.app/api/academy?action=verify_scholarship_code", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ code }),
+      });
+      const data = await res.json();
+      if (!res.ok || !data.ok || !data.url) {
+        throw new Error(data.error || "Invalid approval code.");
+      }
+      gateSubmitBtn.textContent = "Unlocked ✓ Redirecting...";
+      window.location.href = data.url;
+    } catch (err) {
+      gateErr.textContent = err.message;
+      gateSubmitBtn.disabled = false;
+      gateSubmitBtn.textContent = "Unlock $99.99 Link →";
+    }
+  }
+</script>
 </body>
 </html>
